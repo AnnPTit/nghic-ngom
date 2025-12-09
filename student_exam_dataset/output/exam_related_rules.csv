@@ -1,0 +1,10 @@
+﻿# Các cột:
+# antecedents = vế trái của luật (điều kiện)
+# consequents = vế phải của luật (kết quả)
+# support = độ phổ biến (tần suất xuất hiện trong dữ liệu)
+# confidence = độ tin cậy (xác suất luật đúng)
+# lift = độ nâng (mức cải thiện so với ngẫu nhiên)
+antecedents,consequents,support,confidence,lift
+hours_studied_bin_trung bình,exam_score_bin_trung bình,0.23,0.71875,1.5796703296703296
+previous_score_bin_cao,exam_score_bin_cao,0.16,0.6666666666666667,1.5151515151515154
+hours_studied_bin_nhiều,exam_score_bin_cao,0.21,0.65625,1.4914772727272727
